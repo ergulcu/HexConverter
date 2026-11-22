@@ -1,0 +1,11 @@
+# Build output (build into dist/; a binary named hexconv here would clash with the hexconv/ package)
+/bin/
+/dist/
+/hexconverter
+*.exe
+*.test
+coverage.out
+
+# IDEs
+.idea/
+.vscode/
