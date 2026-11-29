@@ -3,7 +3,7 @@ module github.com/ergulcu/HexConverter
 go 1.26.0
 
 require (
-	fyne.io/fyne/v2 v2.8.2
+	fyne.io/fyne/v2 v2.8.3
 	golang.org/x/text v0.44.0
 )
 
